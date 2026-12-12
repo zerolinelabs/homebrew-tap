@@ -2,8 +2,8 @@ cask "paws" do
   arch arm: "-apple-silicon"
 
   version "1.0"
-  sha256 arm:   "0a780d7bc9f8d727226afcf5e13cabfa8a5094546b6f6b496f722a5d25380129",
-         intel: "6c98f380debe492e832ba1d84efe994c329fc6f653c7e5f665269db6ce865726"
+  sha256 arm:   "ab0924f32439b5dfe1261f57cba913469e0eabd82c280ab251a175a425c9b744",
+         intel: "01c8a78e810f8cf0dfb456772e417c06a8d47982ebfabf249d33a449b5eecf47"
 
   url "https://dl.trypaws.app/Paws-#{version}#{arch}.dmg"
   name "Paws"
